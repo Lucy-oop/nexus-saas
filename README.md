@@ -20,7 +20,7 @@ A modern, responsive Software-as-a-Service (SaaS) landing page and dashboard moc
 
 1. Clone the repository:
 \`\`\`bash
-git clone https://github.com/YOUR-USERNAME/nexus-saas.git
+git clone https://lucy-oop.github.io/nexus-saas/
 \`\`\`
 
 2. Navigate to the project directory:
